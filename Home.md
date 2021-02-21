@@ -63,7 +63,7 @@ The ready-to-fab board files are created automatically by Hellen One scripts, us
 First thing first, please check if a similar [Hellen One board](boards) already exists. Maybe you can adapt the existing design for your needs. Most of the boards are extremely flexible with lots of extended features.
 
 If you want to create a Hellen One board from scratch, here's a rough plan:
-* create a pinout spreadsheet for your ECU connector, with detailed pin descriptions;
+* create a pinout spreadsheet for your ECU connector, with detailed pin descriptions; for example https://docs.google.com/spreadsheets/d/1H0cZPAJFbpprgSu1Y8BiAYzXbqddvIn-Hhod4QCVQwk/edit
 * create an accurate drawing of a board that fits inside your ECU case;
 * use your favorite EDA software (Kicad, Altium CircuitMaker/Designer) and create a new project for your ECU frame;
 * add [modules](modules) from Hellen One library to your schematics;
