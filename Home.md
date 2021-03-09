@@ -23,7 +23,7 @@ One would use For example KiCad to design frame PCB and generate gerbers, BOM an
 
 Hellen One module is never intended to be separate PCBs, they are like building blocks inside a 'frame' board. Modules are published as footprints (used in a frame) with gerbers (contains the 'insides' of a module).
 
-<module_example_img.png>
+![x](images/hellen-one-frame-example.png)
 
 ## What is a board?
 
