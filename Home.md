@@ -59,10 +59,11 @@ The ready-to-fab board files are created automatically by Hellen One scripts, us
   * [power5](module-power5) module, is a power source for low-voltage ECU circuitry;
   * [ign8](module-ign8) module, has 8 low-voltage drivers for logic-level ignition Coil-On-Plugs or igniters;
   * [knock](module-knock) module, knock sensor signal pre-processor;
-  * [can](module-can) module, a CAN interface tranceiver;
-  * [lin](module-lin) module, a LIN (K-Line) interface tranceiver;
+  * [can](module-can) module, a CAN interface transceiver;
+  * [lin](module-lin) module, a LIN (K-Line) interface transceiver;
   * [sd](module-sd) module, a micro-SD card adapter for rusEFI datalogger;
   * [stlink](module-stlink) module, a ST-Link/V2mini connector for debugging;
+  * [vr](module-vr) MAX9926 Variable Reluctance signal conditioner;
 
 # [How to create a new board?](board-howto)
 
