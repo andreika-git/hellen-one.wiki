@@ -21,6 +21,10 @@ One would use For example KiCad to design frame PCB and generate gerbers, BOM an
 
 ## What is a module?
 
+Think of the modules as "non integrated circuits", similar to how ASIC is a footprint.
+
+There is no need to know what is in the module, just need to know what the inputs/outputs are.
+
 Hellen One module is never intended to be separate PCBs, they are like building blocks inside a 'frame' board. Modules are published as footprints (used in a frame) with gerbers (contains the 'insides' of a module).
 
 <board_example_img.png>
