@@ -17,13 +17,13 @@ Hellen One frame is a 'skeleton' PCB project, which treats the modules as 'empty
 
 One would use For example KiCad to design frame PCB and generate gerbers, BOM and PDF. Those gerbers+PDF would be consumed by Hellen One merge script to produce overall gerbers, BOM and PDF.
 
-<frame_example_img.png>
+![x](images/hellen-one-frame-example.png)
 
 ## What is a module?
 
 Hellen One module is never intended to be separate PCBs, they are like building blocks inside a 'frame' board. Modules are published as footprints (used in a frame) with gerbers (contains the 'insides' of a module).
 
-![x](images/hellen-one-frame-example.png)
+<board_example_img.png>
 
 ## What is a board?
 
