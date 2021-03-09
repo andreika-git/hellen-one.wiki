@@ -15,6 +15,8 @@ The idea behind Hellen One is that anyone can do a "frame" board with just modul
 
 Hellen One frame is a 'skeleton' PCB project, which treats the modules as 'empty' footprints with pads and connects them all together.
 
+One would use For example KiCad to design frame PCB and generate gerbers, BOM and PDF. Those gerbers+PDF would be consumed by Hellen One merge script to produce overall gerbers, BOM and PDF.
+
 <frame_example_img.png>
 
 ## What is a module?
