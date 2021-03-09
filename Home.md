@@ -64,6 +64,7 @@ The ready-to-fab board files are created automatically by Hellen One scripts, us
   * [sd](module-sd) module, a micro-SD card adapter for rusEFI datalogger;
   * [stlink](module-stlink) module, a ST-Link/V2mini connector for debugging;
   * [vr](module-vr) MAX9926 Variable Reluctance signal conditioner;
+  * [wbo](module-wbo) Wideband Oxygen Sensor controller;
 
 # [How to create a new board?](board-howto)
 
