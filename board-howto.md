@@ -1,6 +1,6 @@
 # How to create a board?
 
-<img src="./diagrams/hellen-one-board-creation-process.svg">
+![Board creation process](./diagrams/hellen-one-board-creation-process.svg)
 
 The board creation process consists of the following steps:
 1. Create a project for your [frame] using your favorite EDA software (Kicad, Altium CircuitMaker/Designer).
