@@ -1,6 +1,5 @@
 # How to create a board?
 
-![Board creation process](./diagrams/hellen-one-board-creation-process.svg)
 <img src="./diagrams/hellen-one-board-creation-process.svg">
 
 The board creation process consists of the following steps:
