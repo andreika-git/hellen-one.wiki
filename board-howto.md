@@ -1,0 +1,11 @@
+# How to create a board?
+
+![Board creation process](./diagrams/hellen-one-board-creation-process.svg)
+<img src="./diagrams/hellen-one-board-creation-process.svg">
+
+The board creation process consists of the following steps:
+1. Create a project for your [frame] using your favorite EDA software (Kicad, Altium CircuitMaker/Designer).
+1. Export your frame into a separate folder (eg. "gerber"): gerber and NC drill files, schematics in PDF, BOM and CPL in csv, 3D component models in VRML (WRL).
+1. Create a small batch file (bash shell format) to call a "copy" script which preprocesses and copies the exported files in a proper format to use in Hellen One project.
+1. Create another small batch file to call a "create" script which gathers all board files altogether to create a ready-to-fab board.
+

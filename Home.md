@@ -86,3 +86,7 @@ If you want to create a Hellen One board from scratch, here's a rough plan:
 # [How to create a new module?](module-howto)
 
 [More info...](module-howto)
+
+# [How to use the scripts to create a board?](scripts-howto)
+
+[More info...](module-howto)
