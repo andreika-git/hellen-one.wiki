@@ -1,3 +1,1 @@
-1. Charge battery, disconnect battery charger
-
-1. Warm up vehicle on OEM ECU
+https://github.com/rusefi/rusefi/wiki/HOWTO-Test-New-ECU-Design
