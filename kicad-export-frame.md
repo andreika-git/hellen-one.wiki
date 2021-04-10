@@ -23,13 +23,13 @@ Press "Generate" to create a BOM file in that folder.
 
 3. Then open the PCB editor and make sure you prepared the PCB project correctly:
 * Create a closed border for your frame on the "Edge cuts" layer:
-![x](kicad_edge_cuts.png)
+![x](images/kicad_edge_cuts.png)
 
 * Set the origin points to the left bottom corner of the frame. It should be perfectly aligned with the border lines on the "Edge cuts" layer:
-![x](kicad_origins_menu.png)
+![x](images/kicad_origins_menu.png)
 
 You should see the red crossing with a circle in the corner:
-![x](kicad_origins_example.png)
+![x](images/kicad_origins_example.png)
 
 4. Now set the Gerber export settings (File->Fabrication Outputs->Gerbers...):
 
