@@ -13,8 +13,11 @@ The board creation process consists of the following steps:
 
 # Common Board usability features
 
+1. Main connector pin numbers silkscreen (usually on the back of the board)
+1. Board name, revision and relevant URL on both top and back silk
 1. DFU and Reset buttons
+1. 3v, 5v, 12v green LEDs
 1. GND 3v, 5v, 12v test pads on front of PCB
 1. GND test pad on back side of PCB
-
-1. Main connector pin numbers silkscreen (usually on the back of the board)
+1. Proto area with enough interesting vias wired
+1. Floating/disconnected proto area with vias connected in pairs or groups of three
