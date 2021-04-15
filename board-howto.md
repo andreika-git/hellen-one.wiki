@@ -9,3 +9,12 @@ The board creation process consists of the following steps:
 1. Create a small batch file (bash shell format) to call a "copy" script which preprocesses and copies the exported files in a proper format to use in Hellen One project.
 1. Create another small batch file to call a "create" script which gathers all board files altogether to create a ready-to-fab board.
 
+
+
+# Common Board usability features
+
+1. DFU and Reset buttons
+1. GND 3v, 5v, 12v test pads on front of PCB
+1. GND test pad on back side of PCB
+
+1. Main connector pin numbers silkscreen (usually on the back of the board)
