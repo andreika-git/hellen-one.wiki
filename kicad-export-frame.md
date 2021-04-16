@@ -21,6 +21,8 @@ It's important to specify the correct path to the Hellen One folder containing t
 You can use the relative path to your project folder, as shown on the screenshot. Also please notice the "gerber" folder name in the parameters of the script.
 Press "Generate" to create a BOM file in that folder.
 
+``python "pathToFile/hellen-one-kicad-bom-plugin.py "%I" "%P/gerber/%B.csv"``
+
 3. Then open the PCB editor and make sure you prepared the PCB project correctly:
 * Create a closed border for your frame on the "Edge cuts" layer:
 ![x](images/kicad_edge_cuts.png)
