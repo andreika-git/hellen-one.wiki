@@ -10,6 +10,9 @@ The board creation process consists of the following steps:
 1. Create another small batch file to call a "create" script which gathers all board files altogether to create a ready-to-fab board.
 
 
+# Frame flowgraph
+(./images/flowgraph.png)
+
 
 # Common Board usability features
 
