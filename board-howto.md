@@ -11,7 +11,7 @@ The board creation process consists of the following steps:
 
 
 # Frame flowgraph
-(./images/flowgraph.png)
+![Flowgraph](./images/flowgraph.png)
 
 
 # Common Board usability features
