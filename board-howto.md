@@ -24,4 +24,5 @@ The board creation process consists of the following steps:
 1. GND test pad on back side of PCB
 1. Proto area with enough interesting vias wired: GND, 3v, 5v and a few GPIO
 1. Floating/disconnected proto area with vias connected in pairs or groups of three
-1. Backup power for real time clock
+1. Backup power for real time clock - battery holder or else
+1. White silkscreen notes area
