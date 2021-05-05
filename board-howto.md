@@ -11,12 +11,15 @@ The board creation process consists of the following steps:
 
 
 # Frame flowgraph
+It is recommended to place main connector on the left side of the schematics for best readability.
+
 ![Flowgraph](./images/flowgraph.png)
 
 
 # Common Board usability features
 
 1. Main connector pin numbers silkscreen (usually on the back of the board)
+1. Main connector per pin function silkscreen where we have space
 1. Board name, revision and relevant URL on both top and back silk
 1. DFU and Reset buttons
 1. 3v, 5v, 12v green LEDs
