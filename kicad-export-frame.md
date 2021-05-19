@@ -56,6 +56,7 @@ Press "Generate Position File" to save the CPL file in .csv format.
 ![x](images/kicad_export_vrml.png)
 
 Make sure to specify the correct file path to the gerber/hellenXXXyyy.wrl (the file name should already match the frame name, you should just specify the "gerber" folder to store the file).
+Also it's important to specify the correct coordinates for the origin. It should match the board origin which has been set earlier. You can find the exact numbers inside the .kicad_pcb file under the names "aux_axis_origin" and "grid_origin".
 
 8. Take a look inside the "gerber" folder. You should see the following file list:
 
