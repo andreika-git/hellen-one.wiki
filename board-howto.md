@@ -22,7 +22,7 @@ It is recommended to place main connector on the left side of the schematics for
 1. Main connector per pin function silkscreen where we have space
 1. Board name, revision and relevant URL on both top and back silk
 1. DFU and Reset buttons
-1. 3v, 5v, 12v green LEDs
+1. [LED-convention](LED-convention)
 1. GND 3v, 5v, 12v test pads on front of PCB
 1. GND test pad on back side of PCB
 1. Proto area with enough interesting vias wired: GND, 3v, 5v and a few GPIO
