@@ -1,1 +1,1 @@
-Here we have rusEFI own VR decoder
+Here we have rusEFI own VR decoder based on https://github.com/mck1117/vr-interface
