@@ -5,3 +5,5 @@ At the moment we have two small H-bridges. At the moment we have some estimates 
 ![Output list](images/module-output-table.png)
 
 [Schematics 0.2](https://github.com/andreika-git/hellen-one/blob/master/modules/output/0.2/output-schematic.pdf)
+
+See also [Dumb-Coils-Igniters](Dumb-Coils-Igniters)
