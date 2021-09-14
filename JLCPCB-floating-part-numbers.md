@@ -1,17 +1,1 @@
-"2.2uH","L420"
-C36828
-C89016
-
-
-"SMD1206P050TF/24","F410, F300"
-C209741
-C70076
-
-Q305
-C174042
-C113610
-
-
-stm32 176
-C117817
-C33993
+[JLC-fabrication-component-substitution-options](JLC-fabrication-component-substitution-options)
