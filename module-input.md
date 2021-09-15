@@ -10,3 +10,6 @@ Simplest to use analog inputs above the most standard
 * map3
 * o2s2 
 * aux
+
+
+See implementation notes at https://github.com/rusefi/hellen154hyundai/issues/19
