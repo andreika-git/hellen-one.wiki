@@ -4,8 +4,8 @@ See also notes at https://github.com/rusefi/rusefi/blob/master/firmware/config/b
 
 [mcu 176 0.1](https://github.com/andreika-git/hellen-one/blob/master/modules/mcu/0.1/mcu-schematic.pdf)
 
-# Inputs
+# Supply Input
 5v
 
-# Outputs
+# Supply Output
 5v for analog sensors based on LC-filtered 5v input
