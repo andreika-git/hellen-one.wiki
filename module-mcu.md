@@ -4,8 +4,9 @@ See also notes at https://github.com/rusefi/rusefi/blob/master/firmware/config/b
 
 [mcu 176 0.1](https://github.com/andreika-git/hellen-one/blob/master/modules/mcu/0.1/mcu-schematic.pdf)
 
+
 # Supply Input
 5v
 
 # Supply Output
-5v for analog sensors based on LC-filtered 5v input
+5v for analog sensors based on LC-filtered 5v input. This way we isolate op-amp power supply from sensor and etc noises.
