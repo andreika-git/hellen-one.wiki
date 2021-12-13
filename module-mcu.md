@@ -10,3 +10,8 @@ See also notes at https://github.com/rusefi/rusefi/blob/master/firmware/config/b
 
 # Supply Output
 5v for analog sensors based on LC-filtered 5v input. This way we isolate op-amp power supply from sensor and etc noises.
+
+&#128721; NOT protected against grounding
+
+&#128721; NOT protected against +12 back-feed
+
