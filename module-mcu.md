@@ -15,3 +15,7 @@ See also notes at https://github.com/rusefi/rusefi/blob/master/firmware/config/b
 
 &#128721; NOT protected against +12 back-feed
 
+
+Random note:
+mcu 144 v0.5 has approximately 6 totally unused stm32 GPIO pins
+
