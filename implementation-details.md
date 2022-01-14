@@ -18,3 +18,5 @@ ibom generation depends on
 
 
 Node.js and puppeteer
+
+https://github.com/andreika-git/gerbmerge python
