@@ -1,3 +1,7 @@
+Part of analog input schematics like op-amp is actually on [module-mcu](module-mcu) which accepts 0-5v analog signals.
+
+
+
 Most common most consistent analog inputs:
 * CLT
 * IAT
