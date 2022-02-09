@@ -35,11 +35,14 @@ One pin is used to provide a Vcc(3.3) or Vdd(0) voltage to the capacitor through
 
 - Solve the equations:
    Vl = Vcc * (1 - exp(-Tl / RC)) = Vt * exp(-Td / RC)
+
    Vcc * (1 - exp(-Tl / RC)) = Vcc * (1 - exp(-Tc1 / RC)) * exp(-Td / RC)
+   
    (1 - exp(-Tl / RC)) = (1 - exp(-Tc1 / RC)) * exp(-Td / RC)
 
 - Simplify the equation:
    X = exp(-1/(RC))
+   
    (1 - X^Tc1) * X^Td + X^Tl - 1 = 0
 
    X^Td - X^(Tc1+Td) + X^(Tc2-Tc1) - 1 = 0
