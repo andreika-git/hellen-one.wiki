@@ -11,3 +11,7 @@ See also https://github.com/rusefi/rusefi/wiki/Tag-Connect-TC2030
 # Magic Parts
 
 MOSFET BTS3028SDR
+
+# WBO pinout usage:
+
+![pinout](./images/module-wbo-lsu-pinouts.jpg)
