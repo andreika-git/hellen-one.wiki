@@ -22,20 +22,20 @@ One pin is used to provide a Vcc(3.3) or Vdd(0) voltage to the capacitor through
 # The math proof:
 
 - Charging formula #1:
-  Vt = Vññ * (1 - exp(-Tc1 / RC))
+  Vt = Vcc * (1 - exp(-Tc1 / RC))
 
 - Discharging formula:
   Vl = Vt * exp(-Td / RC)
 
 - Charging formula #2:
-  Vl = Vññ * (1 - exp(-Tl / (RC)))
+  Vl = Vcc * (1 - exp(-Tl / (RC)))
 
 - Where Tl is a charging time from 0 to Vl:
   Tl = Tc1 - Tc2
 
 - Solve the equations:
-   Vl = Vññ * (1 - exp(-Tl / RC)) = Vt * exp(-Td / RC)
-   Vññ * (1 - exp(-Tl / RC)) = Vññ * (1 - exp(-Tc1 / RC)) * exp(-Td / RC)
+   Vl = Vcc * (1 - exp(-Tl / RC)) = Vt * exp(-Td / RC)
+   Vcc * (1 - exp(-Tl / RC)) = Vcc * (1 - exp(-Tc1 / RC)) * exp(-Td / RC)
    (1 - exp(-Tl / RC)) = (1 - exp(-Tc1 / RC)) * exp(-Td / RC)
 
 - Simplify the equation:
