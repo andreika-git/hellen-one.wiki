@@ -20,3 +20,5 @@ Simplest to use analog inputs above the most standard
 Res1 Res2 Res3 Sens1 Sens2 Sens3 Sens4 are currently only used for digital inputs and switches.
 
 See implementation notes at https://github.com/rusefi/hellen154hyundai/issues/19
+
+all inputs are +12v tolerant
