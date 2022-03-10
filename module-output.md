@@ -10,6 +10,8 @@ See also [Dumb-Coils-Igniters](Dumb-Coils-Igniters)
 
 # Parts Options
 
+Vds >= 40V, Rds < 0.2, current 1.5А+, switch time
+
 * AUIPS2041LTR
 
 * ZXMS6005SGTA
