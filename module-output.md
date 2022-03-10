@@ -15,3 +15,7 @@ See also [Dumb-Coils-Igniters](Dumb-Coils-Igniters)
 * ZXMS6005SGTA
 
 * BSP76E6433HUMA1
+
+
+Not an option BSP75GTA
+BTS3205N (too weak) VNN1NV04 (did not work on real vehicle for unknown reasons)
