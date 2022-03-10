@@ -13,3 +13,5 @@ See also [Dumb-Coils-Igniters](Dumb-Coils-Igniters)
 * AUIPS2041LTR
 
 * ZXMS6005SGTA
+
+* BSP76E6433HUMA1
