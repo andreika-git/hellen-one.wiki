@@ -23,3 +23,7 @@ mcu 144 v0.5 has approximately 6 totally unused stm32 GPIO pins
 See also [module-input](module-input) for analog inputs info
 
 # Changelog
+
+rev 0.X:
+
+* Improved 5v sensor output protection
