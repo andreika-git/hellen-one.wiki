@@ -24,6 +24,6 @@ See also [module-input](module-input) for analog inputs info
 
 # Changelog
 
-rev 0.X:
+rev 0.6:
 
-* Improved 5v sensor output protection
+* Improved 5v sensor output protection see https://github.com/andreika-git/hellen-one/blob/master/CHANGELOG.md#mcu-06-and-mcu144-06
