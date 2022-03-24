@@ -10,6 +10,8 @@ See also https://github.com/rusefi/rusefi/wiki/Tag-Connect-TC2030
 
 # Magic Parts
 
+STM32F042K6T6 or STM32F042K6T7 	LQFP-32
+
 MOSFET BTS3028SDR
 
 # WBO pinout usage:
