@@ -11,11 +11,11 @@ Most common most consistent analog inputs (x5):
 * First Primary TPS
 * First Pedal Position Sensor
 
-Simplest to use analog inputs above the most standard (x4)
+Simplest to use analog inputs above the most standard (x7)
 * map2
 * map3
 * o2s2 
-* aux
+* aux1/aux2/aux3/aux4
 
 Res1 Res2 Res3 Sens1 Sens2 Sens3 Sens4 are currently only used for digital inputs and switches.
 
