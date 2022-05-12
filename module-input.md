@@ -19,7 +19,7 @@ Simplest to use analog inputs above the most standard (x7)
 * o2s2 
 * aux1/aux2/aux3/aux4
 
-Also crank/cam could be ananlog
+Also crank/cam could be ananlog (x2)
 
 Res1 Res2 Res3 Sens1 Sens2 Sens3 Sens4 are currently only used for digital inputs and switches.
 
