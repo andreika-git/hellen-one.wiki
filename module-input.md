@@ -4,14 +4,14 @@ Part of analog input schematics like op-amp is actually on [module-mcu](module-m
 TL,DR: we have 16 analog inputs including pretty much mandatory VBatt which on stm32 goes into adc1/adc2, and adc3 is currently used only for knock.
 
 
-Most common most consistent analog inputs:
+Most common most consistent analog inputs (x5):
 * VBatt
 * CLT
 * IAT
 * First Primary TPS
 * First Pedal Position Sensor
 
-Simplest to use analog inputs above the most standard 
+Simplest to use analog inputs above the most standard (x4)
 * map2
 * map3
 * o2s2 
