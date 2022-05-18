@@ -40,6 +40,6 @@ https://github.com/rusefi/hellen121vag
 
 2. Экспортируются файлы фрейма в папку gerber например https://github.com/rusefi/hellen121vag/tree/main/gerber по инструкции https://github.com/andreika-git/hellen-one/wiki/kicad-export-frame
 
-3. вызывается скрипт step2_copy_gerbers.sh который создаёт папки boards и добавляется суффиксы версий к именам всех файлов.
+3. вызывается скрипт step2_copy.sh который создаёт папки boards и добавляется суффиксы версий к именам всех файлов.
 
-4. вызывается скрипт step3 который склеивает фрейм и модули hellen
+4. вызывается скрипт step3_create_board.sh который склеивает фрейм и модули hellen
