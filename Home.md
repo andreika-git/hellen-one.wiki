@@ -35,9 +35,13 @@ The ready-to-fab board files are created automatically by Hellen One scripts, us
 
 # [List of Hellen One boards](boards):
 
-* [Hellen121vag](https://github.com/rusefi/rusefi/wiki/Hellen121VAG)
+* [Hellen121vag](https://github.com/rusefi/rusefi/wiki/Hellen121VAG) An open-source 121-pin sample board, partially compatible with VAG ME7.x connectors.
 
-  An open-source 121-pin sample board, partially compatible with VAG ME7.x connectors.
+* https://github.com/rusefi/hellen154hyundai Genesis Coupe
+
+* https://github.com/rusefi/alphax-2chan smaller Hellen universal unit
+
+* https://github.com/rusefi/alphax-4chan universal board for 4 cylinder applications
 
 * [Hellen81](Hellen81)
 
