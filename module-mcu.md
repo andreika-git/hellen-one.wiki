@@ -5,6 +5,8 @@ See also notes at https://github.com/rusefi/rusefi/blob/master/firmware/config/b
 [mcu 176 0.1](https://github.com/andreika-git/hellen-one/blob/master/modules/mcu/0.1/mcu-schematic.pdf)
 
 
+[TC2030 on-board](https://github.com/rusefi/rusefi/wiki/Tag-Connect-TC2030)
+
 # Supply Input
 5v
 
