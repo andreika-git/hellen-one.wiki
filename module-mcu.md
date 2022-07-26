@@ -19,7 +19,9 @@ See also notes at https://github.com/rusefi/rusefi/blob/master/firmware/config/b
 
 
 Random note:
-mcu 144 v0.5 has approximately 6 totally unused stm32 GPIO pins
+mcu 144 v0.5 has approximately 6 totally unused/not connected stm32 GPIO pins
+
+mcu 176 v0.5 has approximately 16 totally unused/not connected stm32 GPIO pins
 
 
 See also [module-input](module-input) for analog inputs info
