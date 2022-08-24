@@ -26,3 +26,5 @@ Res1 Res2 Res3 Sens1 Sens2 Sens3 Sens4 are currently only used for digital input
 See implementation notes at https://github.com/rusefi/hellen154hyundai/issues/19
 
 all inputs are +12v tolerant
+
+![image](https://user-images.githubusercontent.com/48498823/186497119-9ab1d785-fd53-4f1b-aab0-d8f83d68f9b6.png)
