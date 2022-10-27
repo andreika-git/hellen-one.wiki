@@ -1,4 +1,11 @@
-AP2337SA-7
+# MCU power
+
+Optional, matters only for powering board via USB. Hellen would work without it.
+
+AP2331SA-7 C500764
+
+AP2331W-7 C460346
+
 AP2331TDSA-7
 
 
@@ -11,3 +18,9 @@ Q305 C174042 C113610
 stm32 176 C117817 C33993
 
 # Fuse 1206
+
+## Primary main fuse 5Aish
+
+JFC1206-1500FS C136351
+
+S1206-F-5.0A C553924
