@@ -19,8 +19,10 @@ stm32 176 C117817 C33993
 
 # Fuse 1206
 
-## Primary main fuse 5Aish
+## Main fuse 5Aish
 
 JFC1206-1500FS C136351
 
 S1206-F-5.0A C553924
+
+## low current output channel fuse
