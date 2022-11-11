@@ -1,4 +1,8 @@
+Module input has over-voltage protection, RC filters and pull-up/pull-downs
+
 Part of analog input schematics like op-amp is actually on [module-mcu](module-mcu) which accepts 0-5v analog signals.
+
+
 
 
 TL,DR: we have 16 analog inputs including pretty much mandatory VBatt which on stm32 goes into adc1/adc2, and adc3 is currently used only for knock.
