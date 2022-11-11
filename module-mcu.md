@@ -26,6 +26,12 @@ mcu 176 v0.5 has approximately 16 totally unused/not connected stm32 GPIO pins
 
 See also [module-input](module-input) for analog inputs info
 
+FAQ:
+
+Q: why do we have op-amps?
+
+A: TBD
+
 # Changelog
 
 rev 0.7:
