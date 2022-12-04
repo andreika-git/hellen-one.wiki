@@ -58,15 +58,17 @@ The ready-to-fab board files are created automatically by Hellen One scripts, us
 # [List of Hellen One modules](modules):
   * [MCU](module-mcu) module, the "brain" of ECU, which controls other modules (74 I/Os, USB, SWD, 2xSPI, I2C, CAN, UART);
   * [input](module-input) module, takes care of all analog and digital signals from sensors (24 inputs total);
+  * [sd](module-sd) module, a micro-SD card adapter for rusEFI datalogger;
+  * [ign8](module-ign8) module, has 8 low-voltage drivers for logic-level ignition Coil-On-Plugs or igniters;
+  * [Mega-MCU](module-mega-mcu) all of the above integrated together;
   * [output](module-output) module, has power drivers for injectors, actuators, relays and other peripherals, 28 outputs total;
   * [power12](module-power12) module, handles battery and ignition switch voltages;
   * [power5](module-power5) module, is a power source for low-voltage ECU circuitry;
-  * [ign8](module-ign8) module, has 8 low-voltage drivers for logic-level ignition Coil-On-Plugs or igniters;
   * [knock](module-knock) module, knock sensor signal pre-processor;
   * [can](module-can) module, a CAN interface transceiver;
   * [lin](module-lin) module, a LIN (K-Line) interface transceiver;
-  * [sd](module-sd) module, a micro-SD card adapter for rusEFI datalogger;
   * [stlink](module-stlink) module, a ST-Link/V2mini connector for debugging;
+  * [vr-discrete](module-vr-discrete) rusEFI VR decoder;
   * [vr](module-vr) MAX9926 Variable Reluctance signal conditioner;
   * [wbo](module-wbo) Wideband Oxygen Sensor controller;
 
