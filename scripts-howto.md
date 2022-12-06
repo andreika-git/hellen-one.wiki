@@ -7,13 +7,23 @@ We recomment using docker to combine hellen pieces together. We even have github
 
 # How to use the scripts to create a module?
 
-Syntax example:
+Syntax example for Kicad modules:
 
 ```
 cd hellen-one
-python2.7 ./bin/copy_from_Kicad.py "modules" "kicad/modules" "gerber" "vr-discrete" "0.2"
+python ./bin/copy_from_Kicad.py "modules" "kicad/modules" "gerber" "vr-discrete" "0.2"
 ```
 
 Before starting the script, please make sure you have exported the gerber files from Kicad to the following folder:
 
 ./hellen-one/kicad/modules/hellen1-vr-discrete/gerber 
+
+Syntax example for AD modules:
+
+```
+cd hellen-one
+sh ./bin/copy_from_AD.sh  "../path-to-AD-workspace" "." "modules" "can" "0.1"
+```
+
+The exported gerber files should be placed into the "path-to-AD-workspace/modules/hellen1-can/jlc-0.1" (where "can" and "0.1" are the module name and revision)
+The preferred method of exporting from AD is to use the corresponding .OutJob file.
