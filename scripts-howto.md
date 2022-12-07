@@ -5,7 +5,12 @@ Please refer to [How to create a new board?](board-howto) for more info on where
 
 We recomment using docker to combine hellen pieces together. We even have github acrion to invoke that docker see https://github.com/rusefi/hellenSkeleton!
 
-# How to use the scripts to create a module?
+# How to create a module
+
+* Export gerbers/BOM/CPL/WRL from KiCAD or AD
+* Convert from EDA-specific format into unified Hellen format using appropriate script(s)
+
+
 
 Syntax example for Kicad modules:
 
