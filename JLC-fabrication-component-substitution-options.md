@@ -27,6 +27,8 @@ S1206-F-5.0A C553924
 
 ## low current output channel fuse
 
+JK-nSMD050-30 1206 500mA C720075
+
 # TLS115 
 
 Any TLS115B or TLS115D would work as long as package (SOIC-8 or DSOP-10) matches your board. Some boards are designed to use both footprints to make life easier.
