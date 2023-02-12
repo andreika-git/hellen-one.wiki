@@ -1,8 +1,11 @@
 # Power Management
 
-OUT_PWR_EN with pulldown 
-
-
+OUT_PWR_EN with pulldown. Logic high enables:
+* V33_SWITCHABLE;
+* V5A_SWITCHABLE;
+* uSD card;
+* input submodule: OpAmps, multiplexer, pullups;
+* TLS115 protected 5V output if connected to power 12 and 5 module.
 
 [schematics 0.2](https://github.com/andreika-git/hellen-one/blob/master/modules/mega-mcu144/0.2/mega-mcu144-schematic.PDF)
 
