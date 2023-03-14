@@ -14,9 +14,19 @@ Vds >= 40V, Rds < 0.2, current 1.5А+, switch time
 
 * AUIPS2041LTR
 
-* ZXMS6005SGTA
+* ZXMS6005SGTA (source tab pad) or ZXMS6005DGTA (drain tab pad)
 
 * BSP76E6433HUMA1
+
+
+The module uses SOT-223 footprints with an isolated tab pad:
+
+![Isolated tab-pad for power transistors](images/module-output-sot223-isolated-tab-pad.png)
+
+So it can be either source or drain pad pinout:
+
+![Source tab-pad supported](https://user-images.githubusercontent.com/48498823/224889246-04b6582b-fb87-4eee-b2cb-5375b57772f3.png) ![Drain tab-pad supported](https://user-images.githubusercontent.com/48498823/224889261-eb203859-0475-4970-89bc-cc7a8bf4ce8b.png)
+
 
 
 Not an option BSP75GTA
