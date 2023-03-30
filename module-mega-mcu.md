@@ -2,6 +2,7 @@ mega mcu is part of the second generation of hellen ECU modules. mega mcu consis
 * mcu
 * input module
 * ignition module with LEDs
+* CAN transiever
 * reset & PROG/DFU buttons
 * SD card
 * baro & accelerometer sensors
