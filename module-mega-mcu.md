@@ -1,11 +1,11 @@
-# Power Management
-
 mega mcu is part of the second generation of hellen ECU modules. mega mcu consists of what what previously done separately:
 * mcu
 * input module
 * ignition module with LEDs
 * reset & PROG/DFU buttons
 * SD card
+
+# Power Management
 
 OUT_PWR_EN with pulldown. Logic high enables:
 * V33_SWITCHABLE;
