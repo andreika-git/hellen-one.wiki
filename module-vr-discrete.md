@@ -6,18 +6,17 @@ Optional VR_ANALOG if routed should go to ADC3
 
 See https://github.com/rusefi/hellen121vag/issues/60
 
-На выходе U753B разность напряжений между входами VR ограниченными до диапазона примерно минус 1..6В плюс 2.5В (Vref).
-U754A вместе с U755 генерирует на выходе короткий положительный импульс, когда выход U753B превышает Vref, т.е. когда VR+ становится больше чем VR-. 
+At the output of the U753B, the voltage difference between the VR inputs is limited to a range of approximately minus 1..6V plus 2.5V (Vref). U754A together with U755 generates a short positive pulse at the output when the output of U753B exceeds Vref, i.e. when VR+ becomes bigger than VR-.
 
-Аналогично U754B и U756 генерируют импульс когда на VR- напряжение больше чем на VR+. Для обеспечения гистерезиса после генерации импульса Vref заменяется на thresh_low и thresh_high, таким образом небольшие колебания вокруг нуля разности напряжений VR+ и VR- не приводят к ложным срабатываниям.
-Эти импульсы переключают RS-триггер из U752 и U757, т.е. после события VR+ > VR- на выходе "0", а после события VR+ < VR- на выходе "1".
+Similarly, U754B and U756 generate a pulse when the voltage on VR- is greater than that on VR+. To provide hysteresis after the pulse is generated, Vref is replaced by thresh_low and thresh_high, so small fluctuations around zero of the voltage difference VR+ and VR- do not lead to false alarms.
+These pulses switch the RS flip-flop from U752 and U757, i.e. after the event VR+ > VR- at the output "0", and after the event VR+ < VR- at the output "1".
 
-U753D и U753C с обвязкой фильтруют ШИМ сигнал от процессора и задают на основе его скважности пороги thresh_low и thresh_high.
+U753D and U753C with strapping filter the PWM signal from the processor and set the thresholds thresh_low and thresh_high based on its duty cycle.
 
-U753A работает как "усилитель" для 2.5В полученных на резисторном делителе, для обеспечения стабильного напряжения VREF.
+The U753A acts as an "amplifier" for the 2.5V received from the resistor divider to provide a stable VREF voltage.
 
-С датчиком Холла система работать не будет, т.к. если одна из линий будет заземлена, сигнал от Холла не будет пересекать напряжение 0В, поскольку разность между сигналом Холла и землей никогда не будет отрицательной и не пересечет 0В. Тем не менее можно подключать VR по одному проводу, а второй заземлять на входе в ЭБУ, так как сигнал на оставшейся линии VR будет пересекать напряжение 0В, но причин так делать кажется нет.
+The system will not work with a Hall sensor, because. if one of the lines is grounded, the signal from the Hall will not cross 0V, since the difference between the Hall signal and ground will never be negative and will never cross 0V. Nevertheless, you can connect VR on one wire, and ground the second at the input to the ECU, since the signal on the remaining VR line will cross the 0V voltage, but there seems to be no reason to do so.
 
-Проект для симуляции не совсем точно повторяющий оригинальную схему в среде Proteus:
+The simulation project repeating but not precisely the original scheme in the Proteus Design Suite:
 https://github.com/andreika-git/hellen-one/blob/master/kicad/modules/hellen1-vr-discrete/vr-discrete-simulation.pdsprj
 
