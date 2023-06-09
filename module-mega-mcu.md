@@ -23,6 +23,9 @@ OUT_PWR_EN with pulldown. Logic high enables:
 
 ## Changelog
 
+# 0.5
+CAN wake-up fix
+
 # 0.4
 [analog inputs bug FIXED](https://github.com/andreika-git/hellen-one/issues/290)
 
