@@ -27,7 +27,7 @@ OUT_PWR_EN with pulldown. Logic high enables:
 [analog inputs bug FIXED](https://github.com/andreika-git/hellen-one/issues/290)
 
 # 0.3
-sleep mode progress
+power supply: sleep mode fixes
 
 [analog inputs bug ADDED](https://github.com/andreika-git/hellen-one/issues/290)
 
