@@ -64,4 +64,8 @@ Also it's important to specify the correct coordinates for the origin. It should
 
 The real file names in your folder should match the name of your frame project (.gbrjob file is optional).
 
+9. Check the results.
 
+If you see a disrupted board image, then maybe you may want to specify an image offset:
+
+* [How to fix a component offset on a board image?](https://github.com/andreika-git/hellen-one/wiki/fix-image-offset-howto)
