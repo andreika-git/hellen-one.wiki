@@ -1,5 +1,5 @@
 
-See also notes at https://github.com/rusefi/rusefi/blob/master/firmware/config/boards/hellen/hellen_meta.h
+See also notes at https://github.com/rusefi/rusefi/blob/master/firmware/config/boards/hellen_meta.h
 
 
 [mcu 176 0.1](https://github.com/andreika-git/hellen-one/blob/master/modules/mcu/0.1/mcu-schematic.pdf)
