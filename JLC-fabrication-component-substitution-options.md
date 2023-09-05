@@ -21,9 +21,9 @@ stm32 176 C117817 C33993
 
 ## Main fuse 5Aish
 
-JFC1206-1500FS C136351
+JFC1206-1500FS [C136351](https://jlcpcb.com/parts/componentSearch?searchTxt=C136351)
 
-S1206-F-5.0A C553924
+S1206-F-5.0A [C553924](https://jlcpcb.com/parts/componentSearch?searchTxt=C553924)
 
 ## low current output channel fuse
 
