@@ -1,4 +1,7 @@
 5VP denotes a protected 5V output for powering sensors.
+
 EN_5VP input is used to enable the 5VP voltage ("low" - off, "high" - on). To control this input, you can use the PWR_EN output from MM, or use a pull-up.
+
 PG_5VP output can be used for diagnostics; "low" level indicates a short circuit in 5VP power bus. PG_5VP output can be left unconnected if diagnostics are not required.
+
 See also [original power12](module-power12)
