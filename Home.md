@@ -62,8 +62,7 @@ The ready-to-fab board files are created automatically by Hellen One scripts, us
   * [ign8](module-ign8) module, has 8 low-voltage drivers for logic-level ignition Coil-On-Plugs or igniters;
   * [Mega-MCU](module-mega-mcu) all of the above integrated together;
   * [output](module-output) module, has power drivers for injectors, actuators, relays and other peripherals, 28 outputs total;
-  * [power12](module-power12) module, handles battery and ignition switch voltages;
-  * [power5](module-power5) module, is a power source for low-voltage ECU circuitry;
+  * [module-power12-and-5](module-power12-and-5) module, handles battery and ignition switch voltages and is a power source for low-voltage ECU circuitry;
   * [knock](module-knock) module, knock sensor signal pre-processor;
   * [can](module-can) module, a CAN interface transceiver;
   * [lin](module-lin) module, a LIN (K-Line) interface transceiver;
@@ -71,6 +70,8 @@ The ready-to-fab board files are created automatically by Hellen One scripts, us
   * [vr-discrete](module-vr-discrete) rusEFI VR decoder;
   * [vr](module-vr) MAX9926 Variable Reluctance signal conditioner;
   * [wbo](module-wbo) Wideband Oxygen Sensor controller;
+  * [power12](module-power12) module, handles battery and ignition switch voltages;
+  * [power5](module-power5) module, is a power source for low-voltage ECU circuitry;
 
 # [How to create a new board?](board-howto)
 
