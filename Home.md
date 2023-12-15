@@ -33,27 +33,12 @@ Hellen One module is never intended to be separate PCBs, they are like building 
 
 The ready-to-fab board files are created automatically by Hellen One scripts, using the frame and module files, by merging them in one PCB.
 
-# [List of Hellen One boards](boards):
-
-* [Hellen121vag](https://github.com/rusefi/rusefi/wiki/Hellen121VAG) An open-source 121-pin sample board, partially compatible with VAG ME7.x connectors.
-
-* https://github.com/rusefi/hellen154hyundai Genesis Coupe
-
-* https://github.com/rusefi/alphax-2chan smaller Hellen universal unit
-
-* https://github.com/rusefi/alphax-4chan universal board for 4 cylinder applications
-
-* [Hellen81](Hellen81)
-
-  An ultracompact and cheap yet full-functional 8-Cylinder ECU board compatible with M7.9.7/ME7.9.7/ME7.8.8/Yanvar7.2/Micas10.3.
+For list of Hellen One boards see https://github.com/andreika-git/hellen-one/#open-source-boards
 
 * A number of commercial PnP projects based on Hellen One Platform:
-  * [Hellen72](https://rusefi.com/s/hellen72), a PnP rusEFI ECU for Mazda Miata NB2
   * Hellen128mercedes
-  * Hellen55bmw
-  * Hellen64_miata99
-  * Hellen88bmw
-  * Hellen134bmw
+  * HellenHondaK
+  * Hellen121nissan
 
 # [List of Hellen One modules](modules):
   * [MCU](module-mcu) module, the "brain" of ECU, which controls other modules (74 I/Os, USB, SWD, 2xSPI, I2C, CAN, UART);
