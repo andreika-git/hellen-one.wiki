@@ -1,0 +1,1 @@
+For new designs see also [module-power12-and-5](module-power12-and-5)
