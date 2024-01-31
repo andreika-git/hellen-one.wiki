@@ -10,6 +10,7 @@
 3. Футпринт модуля должен присутствовать в проекте платы данного модуля.
 4. В слоях Module.Edge (для KiCad) и Mechanical 15 (для AD) должен быть нарисован контур модуля
 5. Drill/Place file origin в проекте модуля должен располагаться в левом нижнем углу контура границы модуля.
+6. Название проекта должно начинаться с "hellen1-"
 
 Исходники KiCad модулей хранятся https://github.com/andreika-git/hellen-one/tree/master/kicad/modules
 Пример модуля https://github.com/andreika-git/hellen-one/tree/master/kicad/modules/hellen1-vr-max9924
