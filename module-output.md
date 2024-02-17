@@ -1,5 +1,5 @@
 * 8 x high current low side outputs (injector IAT VVT etc)
-* 🔴 [NO CURRENT LIMITATION ON WEAK OUTPUTS uln2003](https://github.com/andreika-git/hellen-one/issues/360) 🔴
+* 🔴 Not recommended for new designs due to [NO CURRENT LIMITATION ON WEAK OUTPUTS uln2003](https://github.com/andreika-git/hellen-one/issues/360) 🔴
 
 At the moment we have two small H-bridges. At the moment we have some estimates for limitations:
 
