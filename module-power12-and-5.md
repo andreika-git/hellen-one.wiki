@@ -4,4 +4,6 @@ EN_5VP input is used to enable the 5VP voltage ("low" - off, "high" - on). To co
 
 PG_5VP output can be used for diagnostics; "low" level indicates a short circuit in 5VP power bus. PG_5VP output can be left unconnected if diagnostics are not required.
 
+TLS115D0EJXUMA1 is the best part number
+
 See also [original power12](module-power12)
