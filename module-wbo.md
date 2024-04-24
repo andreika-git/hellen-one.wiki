@@ -8,6 +8,16 @@ See https://github.com/mck1117/wideband
 
 See also https://github.com/rusefi/rusefi/wiki/Tag-Connect-TC2030
 
+G is gnd
+
+V is 3.3
+
+D dio
+
+C clk
+
+R rst
+
 # Magic Parts
 
 STM32F042K6T6 or STM32F042K6T7 	LQFP-32
