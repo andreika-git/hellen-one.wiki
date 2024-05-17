@@ -6,4 +6,6 @@ PG_5VP output can be used for diagnostics; "low" level indicates a short circuit
 
 TLS115D0EJXUMA1 is the best part number
 
+(TLS115B0EJXUMA1 does not have status pin)
+
 See also [original power12](module-power12)
