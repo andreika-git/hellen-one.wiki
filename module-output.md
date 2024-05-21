@@ -1,5 +1,7 @@
 * 8 x high current low side outputs (injector IAT VVT etc)
 * 🔴 Not recommended for new designs due to [NO CURRENT LIMITATION ON WEAK OUTPUTS uln2003](https://github.com/andreika-git/hellen-one/issues/360) 🔴
+* at the moment there is no replacement see https://github.com/rusefi/uaefi/ https://github.com/rusefi/alphax-4chan https://github.com/rusefi/hellen154hyundai
+
 
 At the moment we have two small H-bridges. At the moment we have some estimates for limitations:
 
