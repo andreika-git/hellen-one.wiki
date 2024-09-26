@@ -34,3 +34,8 @@ GND
 
 ![image](https://github.com/user-attachments/assets/9e3d660d-b8f9-4d08-8788-735108017434)
 
+3v
+
+![image](https://github.com/user-attachments/assets/28d7bf17-78a4-43df-bcba-a9ef750c9e28)
+
+
