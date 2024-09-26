@@ -39,3 +39,6 @@ GND
 ![image](https://github.com/user-attachments/assets/28d7bf17-78a4-43df-bcba-a9ef750c9e28)
 
 
+SWDIO
+
+![image](https://github.com/user-attachments/assets/9db3b242-9819-44f2-af75-e68770fc7fef)
