@@ -27,3 +27,10 @@ MOSFET BTS3028SDR
 # WBO pinout usage:
 
 ![pinout](./images/module-wbo-lsu-pinouts.jpg)
+
+# Diagnostics hints
+
+GND
+
+![image](https://github.com/user-attachments/assets/9e3d660d-b8f9-4d08-8788-735108017434)
+
