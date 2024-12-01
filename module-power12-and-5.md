@@ -1,8 +1,8 @@
-In_vign is an input, 12v when ignition is in start or run
+In_vign optional input, 12v when ignition is in start or run.
 
-V12_perm is battery, hot at all times (very optional - only used for real time clock if not equipped by 3v battery)
+V12_Raw optional input is power from the main relay.
 
-V12_Raw is power from the main relay, if so equipped.
+V12_perm input is battery, hot at all times (very optional - only used for real time clock if not equipped by 3v battery)
 
 5VP denotes a protected 5V output for powering sensors.
 
