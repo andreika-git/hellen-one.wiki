@@ -23,6 +23,10 @@ OUT_PWR_EN with pulldown. Logic high enables:
 
 ## Changelog
 
+# 0.7
+BOOT1, LED IO on module edge
+[Too big SD capacitance fix](https://github.com/andreika-git/hellen-one/issues/353)
+
 # 0.5
 [CAN wake-up fix](https://github.com/andreika-git/hellen-one/commit/92bfd36fcd251dc53f9ab6b956f9e33ff948c83b)
 
